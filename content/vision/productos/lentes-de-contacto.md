@@ -60,6 +60,8 @@ sections:
         answer: "Consúltanos: valoramos tu lágrima y te proponemos la solución adecuada (material de la lente, humectantes, pauta de uso)."
       - question: "¿Qué pasa si uso las diarias más de un día?"
         answer: "Pierdes justo lo que las hace seguras: están diseñadas para desecharse tras cada uso y minimizar así el riesgo de infección. No lo hagas."
+      - question: "¿Qué es una lente protésica?"
+        answer: "Es una lente de contacto personalizada que devuelve al ojo un aspecto natural. Las elaboramos para personas con leucoma, una mancha blanquecina en la córnea, para recuperar la armonía de la mirada. [Mira un caso real](#lentes-protesicas)."
       - question: "¿Seguiré usando gafas?"
         answer: "Sí — las gafas siguen siendo necesarias para los momentos sin lentillas. Lentillas y gafas se complementan, no se sustituyen."
       - question: "¿Puedo usar gafas de sol con lentillas?"
@@ -112,5 +114,20 @@ En Fausto no te damos una caja y suerte. Hacemos una **adaptación personalizada
 - **Lentes terapéuticas** — actúan como «vendaje ocular» para proteger la superficie del ojo dañada por una úlcera o distrofia, aliviando el dolor y ayudando a la regeneración de la córnea.
 - **Córnea irregular y queratocono** — el queratocono produce un astigmatismo que las gafas no pueden corregir. Una lente de contacto especial es el mejor método para mejorar la visión — y la calidad de vida — de estos pacientes. En Fausto adaptamos lentes para queratocono.
 - **Ortoqueratología (Orto-K)** — lentes que se usan durmiendo y permiten ver todo el día sin gafas ni lentillas, además de frenar el avance de la miopía. → [Todo sobre Orto-K](/vision/servicios/control-miopia/)
+- **Lentes protésicas** — personalizadas para personas con leucoma, para recuperar la armonía estética de la mirada. → [Ver el antes y el después](#lentes-protesicas)
+
+### Lentes protésicas: recuperar la armonía de la mirada {#lentes-protesicas}
+
+El **leucoma** es una mancha blanquecina en la córnea que cambia el aspecto del ojo.
+
+Elaboramos **lentes protésicas personalizadas para personas con leucoma**, adaptadas a las necesidades de cada paciente, para recuperar la armonía estética de la mirada.
+
+{{< figure src="/images/223-lente_protesica_antes.webp" alt="Mirada de un paciente con leucoma: uno de sus ojos tiene la córnea blanquecina" caption="**Antes:** ojo con leucoma, sin lente." >}}
+
+{{< figure src="/images/223-lente_protesica_despues.webp" alt="Mirada del mismo paciente con la lente protésica puesta: los dos ojos tienen un aspecto similar" caption="**Después:** con su lente protésica personalizada." >}}
+
+Este pequeño cambio estético no mejora cómo ves, pero sí, y enormemente, **cómo te ven a ti**.
+
+No hay dos miradas iguales, así que tampoco hay dos lentes iguales. Cuéntanos tu caso con toda tranquilidad: lo vemos contigo, sin prisa.
 
 {{< cta title="Pide tu adaptación de lentillas" microcopy="Estudio completo de córnea y lágrima · Te enseñamos a ponerlas y quitarlas" >}}

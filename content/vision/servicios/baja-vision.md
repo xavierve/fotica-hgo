@@ -29,7 +29,7 @@ hero:
   preset: contact
   labelCall: "Cuéntanos tu caso"
   image: "/images/214-baja_vision_hero.webp"
-  imageAlt: "Una óptico-optometrista muestra una lupa de mano a una paciente mayor durante una consulta de baja visión"
+  imageAlt: "Juan, especialista en baja visión, ajusta una gafa de prueba a una paciente mayor durante la consulta"
 
 sections:
   - type: faq
@@ -86,6 +86,8 @@ No existe «la» ayuda de baja visión: existe la adecuada para cada persona, ca
 - **Ayudas ópticas** — lupas (manuales, con soporte, de pecho, de bolsillo), microscopios, telescopios, telemicroscopios y gafas prismáticas.
 - **Ayudas no ópticas** — filtros selectivos, atriles, iluminación adecuada: pequeños cambios de ergonomía con gran efecto.
 - **Ayudas electrónicas** — lupas-televisión y sistemas de ampliación por proyección, para tareas prolongadas.
+
+Si lo que más te molesta es el deslumbramiento, o te cuesta distinguir bordillos y escaleras, los **filtros ML Filter** reducen el deslumbramiento, aumentan el contraste y acortan la adaptación a los cambios de luz. Y no hay un filtro único para todos: se elige según tu patología y tu actividad. → [Mira qué filtro corresponde a cada caso](/vision/productos/ayudas-visuales/#filtros-ml)
 
 {{< image-text image="/images/214-atencion_D3A0090.webp" imageAlt="Auxiliar óptica de Ópticas Fausto mostrando una ayuda visual a una clienta" reverse="true" >}}
 No dejamos que elijas a ciegas: cada ayuda se prueba en la propia consulta, para que compruebes el efecto antes de decidir.

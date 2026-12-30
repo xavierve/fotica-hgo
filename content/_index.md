@@ -12,7 +12,7 @@ seo:
 og:
   title: "Ópticas Fausto | Visión y audición en Torre del Mar desde 1982"
   description: "Más de 27.000 personas han confiado en Ópticas Fausto para cuidar su visión y su audición."
-  image: "/images/og/100-equipo_fausto_completo.jpg"
+  image: "/images/og/0-inicio.jpg"
   type: "website"
 schema:
   type: "WebPage"

@@ -66,6 +66,20 @@ El pádel se juega a centímetros de la pared y de la pareja de al lado — la p
 
 Para ciclismo, running o náutica, la prioridad cambia: protección frente a sol, viento e impactos leves, con lentes envolventes y [filtros solares o polarizados](/vision/productos/filtros-solares-luz-azul/) según la actividad — graduables en la mayoría de los casos. Te asesoramos según tu deporte y tus horas de práctica.
 
+### Pesca, vela, golf o esquí: el filtro también juega
+
+El sol no molesta igual en una barca que en el green o en una pista nevada. Los **filtros ML Filter** reducen el deslumbramiento y aumentan el contraste, y hay uno para cada afición:
+
+- **Golf y esquí:** ML 450, 500, 511, 527, 550 y 585 (estándar o fotocromáticos), o cualquiera de los polarizados Pol 1 y Pol 3.
+- **Pesca, vela y deportes náuticos:** polarizados al 65 % (gama Pol 1) o al 85 % (gama Pol 3).
+- **Conducción:** ML CI y Drive Wear (polarizado fotocromático) — porque a la barca o al campo de golf también hay que llegar.
+
+Además, son de **material orgánico, ligero**, que disminuye el riesgo de accidente por rotura o caída. → [Lista completa de filtros](/vision/productos/ayudas-visuales/#filtros-ml)
+
+{{< image-text image="/images/227-filtros_polarizados.webp" imageAlt="Mujer y hombre con gafas de lentes polarizadas y filtros ML" reverse="true" >}}
+Deporte y disfrutando del sol a pleno, pero protegiendo la vista de verdad.
+{{< /image-text >}}
+
 ## Gafas de natación y buceo — también con tu graduación
 
 Disponibles **sin y con graduación** (miopía, hipermetropía e incluso bifocales): ver bien dentro del agua cambia por completo la experiencia — y la seguridad — de nadar o bucear.

@@ -71,10 +71,20 @@ Ordenador, móvil, tablet, televisión, luces LED: prácticamente cualquier pant
 
 **Lentes con tratamiento CSR.** Su función preventiva está avalada por estudios de la UCM (Universidad Complutense de Madrid). Su uso continuado aporta, a corto plazo, más confort visual, mejor contraste y menos fatiga; a largo plazo, contribuye a proteger la retina de la exposición prolongada a la luz.
 
-{{< image-text image="/images/224-filtros_visrta.webp" imageAlt="Gafas con filtro de luz azul junto a un portátil" reverse="true" >}}
+{{< image-text image="/images/224-filtros_vista.webp" imageAlt="Gafas con filtro de luz azul junto a un portátil" reverse="true" >}}
 Si tu día pasa entre pantallas, el filtro no se nota mientras trabajas — se nota al final de la jornada, en cuánto menos cansada tienes la vista.
 {{< /image-text >}}
 
 **Recomendado para:** todas las edades — especialmente quienes trabajan muchas horas frente al ordenador o pasan tiempo prolongado con el móvil o la tablet. También disponible para [gafas infantiles](/vision/productos/gafas-infantiles/): los niños de hoy acumulan más horas de pantalla que ninguna generación anterior.
+
+## Cuando tus ojos piden algo más que unas gafas de sol
+
+Si tienes una patología ocular, o si de verdad quieres cuidar tu salud visual para no llegar a tenerla, te interesa conocer los **filtros terapéuticos ML Filter**, avalados por optometristas del Instituto de Baja Visión. Hay versiones para **ordenador, conducción y deporte**, así que lo difícil no es encontrar filtro, sino saber cuál es el tuyo. Para eso estamos nosotros.
+
+- **Máxima protección UV:** bloquean la luz azul, la más molesta para el ojo, desde 400 hasta 585 nm según el filtro.
+- **Más contraste:** los bordillos y las escaleras se distinguen mejor, y caminar por la calle resulta más fácil.
+- **Menos deslumbramiento:** tus ojos se adaptan antes al pasar del sol a la sombra, o de la calle al portal.
+
+**→ [Descubre cuál va contigo en la lista completa de filtros](/vision/productos/ayudas-visuales/#filtros-ml)**
 
 {{< cta title="Pide tu evaluación" microcopy="Evaluación con equipo de exploración óptica · Sin compromiso" >}}

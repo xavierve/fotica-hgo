@@ -25,4 +25,4 @@ Thumbs.db
 node_modules/
 
 # Estadísticas de Hugo (si usas hugo_stats.json para Tailwind JIT)
-hugo_stats.json
+hugo_stats.json/draft-images/originales/

@@ -40,6 +40,8 @@ sections:
         answer: "Depende del resto visual y del tipo de lectura: para consultas breves quizá una lupa manual; para lectura prolongada, un microscopio o una lupa-televisión. Por eso la evaluación es el primer paso."
       - question: "¿Trabajáis con personas de fuera de Torre del Mar?"
         answer: "Sí — atendemos a pacientes de toda la Axarquía y la provincia de Málaga."
+      - question: "¿Para qué patologías se indican los filtros ML Filter?"
+        answer: "Hay filtros indicados para catarata, DMAE, glaucoma, retinopatía diabética, retinosis pigmentaria, albinismo, atrofia de nervio óptico, afaquia y pseudoafaquia (ojos sin cristalino o con lente intraocular), además de después de una cirugía refractiva y en baja visión incipiente. No todos sirven para todo: en la [lista de filtros](#filtros-ml) tienes el detalle, y en consulta los pruebas y elegimos juntos el tuyo."
 
   - type: cta
     preset: contact
@@ -62,8 +64,8 @@ Aumentan el tamaño de lo que miras, con un amplio rango de aumentos que las hac
 - **Lupas de pecho** — cuelgan del cuello y dejan las dos manos libres: costura, punto, manualidades.
 - **Lupas de bolsillo** — para llevar siempre encima.
 
-{{< image-text image="/images/225-ayuda_lupa.webp" imageAlt="Mujer mayor usando una lupa de mano para leer una carta" >}}
-Volver a leer sin forzar la vista ni pedir ayuda — a veces la diferencia la marca una ayuda tan sencilla como esta.
+{{< image-text image="/images/225-ayuda_lupa.webp" imageAlt="Mujer mayor usando gafas que incorporan luz led para zurcir un juguete de una niña" >}}
+Pequeñas ayudas que logran grandes cambios en el día a día. Una lupa para volver a leer sin forzar la vista ni pedir ayuda, o gafas con luz led incorporada, para tener la mejor iluminación cuando hace falta.
 {{< /image-text >}}
 
 ## Microscopios: gafas de gran aumento
@@ -97,14 +99,86 @@ Gafas con lentes terapéuticas que ofrecen confort inmediato: reducen el deslumb
 - Agudeza visual reducida por pérdida de contraste
 - Patologías como DMAE o cataratas
 
+### Filtros ML Filter: para cada ojo y cada luz, el suyo {#filtros-ml}
+
+No hay dos ojos iguales, ni molesta igual el sol de la playa que la luz del supermercado. Por eso los ML Filter son toda una familia de filtros, **avalada por optometristas del Instituto de Baja Visión**. Esto es lo que hacen por ti:
+
+- **Prevención** — máxima protección UV mediante el bloqueo de luz azul, desde 400 nm hasta 585 nm. Absorben la luz azul, formada por las longitudes de onda más molestas y perjudiciales para el ojo. Y reducen eficazmente dos tipos de deslumbramiento: el que provoca la luz al dispersarse a su paso por los medios oculares y el que origina la fluorescencia del cristalino.
+- **Más contraste** — las figuras se separan mejor del fondo. Se nota al andar por la calle, y sobre todo en bordillos y escaleras.
+- **Menos deslumbramiento** — tus ojos tardan menos en adaptarse cuando pasas de la luz a la oscuridad, o al revés.
+- **Resistentes y ligeros** — su material orgánico aguanta mejor los impactos y disminuye el riesgo de accidente por rotura o caída.
+
+Actualmente está demostrada la eficacia del uso de ML Filter para retrasar la progresión de una degeneración macular asociada a la edad (DMAE).
+
+{{< image-text image="/images/225-filtros_ml_filter.webp" imageAlt="Muestrario de lentes ML Filter en distintos tonos, del gris y el rojo al amarillo claro" >}}
+**¿Cuándo convienen?** Si te molesta la luz intensa o te deslumbras, ya sea con el sol o con luz artificial. Si has perdido sensibilidad al contraste. O si te cuesta adaptarte cuando cambia la iluminación. ¿Te suena alguna? Consulta a tu especialista.
+{{< /image-text >}}
+
+## ¿Qué filtro para qué caso?
+
+No te preocupes, el filtro adecuado lo vemos contigo en la tienda, aquí te los mostramos solo como referencia.
+
+> Notas: **DMAE** es la degeneración macular asociada a la edad. **Afaquia** quiere decir que el ojo no tiene cristalino; **pseudoafaquia**, que lleva una lente intraocular en su lugar, por ejemplo tras operarse de cataratas.
+
+### Filtros ML estándar o fotocromáticos
+
+**Condición:** Catarata, afaquia, pseudoafaquia, DMAE, glaucoma, albinismo, atrofia de nervio óptico  
+**Usos:** Ordenador, todo uso (mínimo recomendado)  
+**Filtros:** ML 400, TAC Pol B, TAC Pol G, TAC Pol Y
+
+**Condición:** Pseudoafaquia, poscirugía refractiva  
+**Usos:** Conducción  
+**Filtro:** ML CI
+
+**Condición:** DMAE, atrofia de nervio óptico  
+**Usos:** Golf, esquí  
+**Filtros:** ML 450, ML 500, ML 511
+
+**Condición:** DMAE, retinopatía diabética, glaucoma, retinosis pigmentaria  
+**Usos:** Golf, esquí  
+**Filtros:** ML 527, ML 550, ML 585
+
+### Filtros ML polarizados 65 %
+
+Los filtros polarizados son mucho más que unas gafas de sol. Reducen los reflejos y el deslumbramiento, y aumentan el contraste.
+
+Son aptos para todo tipo de actividades con alta exposición solar, como pueden ser pesca, vela, golf, esquí, deportes náuticos, etc.
+
+**Condición:** Catarata, poscirugía refractiva  
+**Filtros:** ML 400 Pol 1, ML CI Pol 1
+
+**Condición:** DMAE, retinopatía diabética, glaucoma, retinosis pigmentaria  
+**Filtros:** ML 450 Pol 1, ML 500 Pol 1, ML 511 Pol 1, ML 527 Pol 1, ML 550 Pol 1
+
+### Filtros ML polarizados 85 %
+
+Para las mismas actividades que los de 65 %: pesca, vela, golf, esquí, deportes náuticos, etc.
+
+**Condición:** Catarata, poscirugía refractiva  
+**Filtros:** ML 400 Pol 3, ML CI Pol 3, ML 450 Pol 3
+
+**Condición:** Catarata, afaquia, pseudoafaquia, DMAE, glaucoma, albinismo, atrofia de nervio óptico  
+**Filtros:** ML 500 Pol 3, ML 511 Pol 3, ML 527 Pol 3, ML 550 Pol 3, ML 585 Pol 3
+
+### Filtros polarizados fotocromáticos
+
+**Condición:** Baja visión incipiente  
+**Usos:** Conducción  
+**Filtros:** Drive Wear, ML CI
+
+
+> ¿Y cuál es el tuyo? Eso no lo decide una lista: **lo elegimos contigo, probándolo en consulta**.
+
+{{< image-text image="/images/225-filtro_ML_DMAE_confort.webp" imageAlt="Pareja mayor disfrutando de una terraza con filtro selectivo ML DMAE Confort" reverse="true" >}}
+Menos deslumbramiento no es solo comodidad — es volver a disfrutar de una terraza al sol sin entornar los ojos ni perderte la cara de quien tienes delante.
+{{< /image-text >}}
+
 ### Filtro ML DMAE Confort
 
 Lente con filtro selectivo que bloquea la parte más perjudicial y molesta de la luz visible, dejando pasar el resto. Su diseño permite además **aumentar el tamaño de la imagen retiniana**, para aprovechar al máximo las zonas de la retina que no han sufrido daño.
 
 Las personas con **Degeneración Macular (DMAE)** pueden mejorar su calidad de vida y realizar con más facilidad tareas cotidianas — reconocer caras, distinguir bordillos — además de ganar sensación de seguridad dentro y fuera de casa. Pacientes con **glaucoma o retinopatía diabética**, con síntomas similares, también pueden beneficiarse de su adaptación.
 
-{{< image-text image="/images/225-filtro_ML_DMAE_confort.webp" imageAlt="Pareja mayor disfrutando de una terraza con filtro selectivo ML DMAE Confort" reverse="true" >}}
-Menos deslumbramiento no es solo comodidad — es volver a disfrutar de una terraza al sol sin entornar los ojos ni perderte la cara de quien tienes delante.
-{{< /image-text >}}
+
 
 {{< cta title="Cuéntanos tu dificultad" microcopy="Prueba las ayudas en consulta antes de decidir" >}}

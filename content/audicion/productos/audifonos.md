@@ -63,7 +63,9 @@ Así es [la adaptación, paso a paso →](/audicion/servicios/adaptacion-audifon
 
 Si te reconoces, el primer paso no es elegir audífono: es hacerte una revisión con un audioprotesista especializado, que determine **qué tipo y grado de pérdida tienes y cuál es la mejor solución**. Y si tu pérdida apunta a una infección u otro problema tratable con medicación, **te derivamos al otorrino** — no todo se resuelve con un audífono, y te lo diremos.
 
-{{< cta title="Pide tu revisión auditiva" microcopy="30–40 minutos · Sin compromiso" >}}
+{{< image-text image="/images/321-audifonos_nueva_vida.webp" imageAlt="Pareja mayor riendo en una terraza, él le habla al oído, ella con audífono discreto" >}}
+Discreto de verdad es que ni en un susurro al oído se note. Eso es lo que buscamos cuando te lo adaptamos.
+{{< /image-text >}}
 
 ## Las pruebas que hay detrás de nuestra recomendación
 
@@ -89,10 +91,25 @@ Con todos los datos, te explicamos tu caso y te aconsejamos la solución **más 
 - **RITE** — retroauriculares con el auricular dentro del conducto auditivo: más pequeños y estéticos, adaptables a pérdidas **moderadas y severas**. El equilibrio discreción/potencia.
 - **Intracanal (ITE/ITC/CIC)** — van completamente dentro del oído, en una carcasa personalizada, sin nada detrás del pabellón. Distintos tamaños, para pérdidas **leves, moderadas y severas**: los más invisibles.
 
-
-{{< image-text image="/images/321-audifonos_nueva_vida.webp" imageAlt="Pareja mayor riendo en una terraza, él le habla al oído, ella con audífono discreto" >}}
-Discreto de verdad es que ni en un susurro al oído se note. Eso es lo que buscamos cuando te lo adaptamos.
+{{< image-text image="/images/321-audifonos_recargables.webp" imageAlt="Audífonos recargables en su estuche de carga, junto a un teléfono móvil" reverse="true" >}}
+**¡OLVÍDATE DE LAS PILAS!**  
+Los modelos de audífono modernos son recargables, como los móviles. Así que la dificultad de estar cambiando una pila tan pequeña **es cosa del pasado**.
 {{< /image-text >}}
+
+## Tu audífono, conectado a tu vida
+
+Oír bien es el principio. Lo siguiente es seguir la película sin subir el volumen, enterarte de la sobremesa entera y no perderte ni una visita. Para eso hay pequeños accesorios y ayudas que dan mucho juego:
+
+- **La tele, directa a tu audífono** — sonido claro, sin aparatos intermedios.
+- **Un micrófono para quien te habla** — te lleva su voz al audífono hasta a 25 metros, también donde hay ruido.
+- **Un micrófono de mesa** — para las comidas familiares, cuando hablan todos a la vez.
+- **Llamadas y música del móvil** — directamente en tus oídos.
+- **Mandos discretos** — volumen y programa, a mano y sin complicaciones.
+- **Despertadores con vibración y avisadores de timbre y teléfono** — para enterarte de todo en casa, incluso sin el audífono puesto.
+
+Los accesorios inalámbricos son de Interton, para audífonos Interton. Los despertadores y avisadores funcionan por su cuenta, lleves el audífono que lleves.
+
+**→ [Descubre todo lo que puedes conectar a tu día a día](/audicion/productos/ayudas-auditivas/)**
 
 ## La marca de audífonos que mejor funcione contigo.
 trabajamos con todas las marcas, por lo que podemos ofrecerte y **adaptarte el audífono que mejor resuelva tu necesidad auditiva.**

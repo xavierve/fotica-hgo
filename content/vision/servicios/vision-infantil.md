@@ -13,7 +13,7 @@ card:
 
 og:
   title: "La importancia de actuar a tiempo — Visión infantil"
-  description: "Señales de alerta, anomalías más frecuentes y consejos de higiene visual para niños. Revisión desde los 3 años."
+  description: "Señales de alerta, anomalías más frecuentes y consejos de higiene visual para niños. Revisión adaptada a cada edad."
   image: "/images/og/212-vision_infantil.jpg"
   type: "article"
 
@@ -43,12 +43,16 @@ sections:
         answer: "No — al contrario: cuanto más se tarda en tratar, más difícil es recuperar la visión de ese ojo. La detección temprana es decisiva."
       - question: "¿Y si necesita gafas y no quiere llevarlas?"
         answer: "Contamos con monturas infantiles resistentes, cómodas y con diseños que les gustan. [Mira nuestras gafas infantiles →](/vision/productos/gafas-infantiles/)"
+      - question: "¿Hay que echarle gotas en los ojos para la prueba con Plusoptix?"
+        answer: "No. Plusoptix mide con luz infrarroja inofensiva y una iluminación tenue, sin dilatar la pupila. Tu hijo sale viendo igual que entró, sin horas de visión borrosa."
+      - question: "¿Plusoptix sustituye a la revisión del oftalmólogo?"
+        answer: "No. Es una primera valoración muy rápida, que sirve para detectar si hay alguna anomalía. No es una receta definitiva ni reemplaza una revisión oftalmológica completa: si marca una alerta, hacemos pruebas adicionales o te recomendamos acudir al oftalmólogo pediátrico."
 
   - type: cta
     preset: contact
     title: "Hemos visto crecer a media Torre del Mar. Literalmente."
     subtitle: "Muchos de los padres que hoy traen a sus hijos vinieron ellos mismos de niños, de la mano de sus padres. Conocemos la vista de tres generaciones de las mismas familias — y esa continuidad es la mejor herramienta para seguir el desarrollo visual de un niño año a año."
-    microcopy: "Desde los 3 años · Pruebas adaptadas a cada edad"
+    microcopy: "Pruebas adaptadas a cada edad · También si aún no sabe leer"
     labelCall: "Llamar ahora"
 ---
 
@@ -67,6 +71,25 @@ Recomendamos una primera revisión completa **a partir de los 3 años** y contro
 {{< image-text image="/images/212-vision_infantil_revision.webp" imageAlt="Revisión visual infantil en Ópticas Fausto, prueba con lentes de prueba adaptada a la edad del niño" reverse="true" >}}
 Pruebas adaptadas a la edad — sin necesidad de saber leer ni «colaborar como un adulto».
 {{< /image-text >}}
+
+## Plusoptix: le medimos la vista en lo que dura un parpadeo {#plusoptix}
+
+¿Cómo se le mide la vista a quien todavía no sabe leer, ni aguanta quieto, ni tiene ganas? Con **Plusoptix**, un sistema de medición visual rápido, cómodo y no invasivo, especialmente indicado para detectar posibles alteraciones visuales en niños. Sin dolor, sin estrés y sin que tu hijo tenga que leer letras ni colaborar activamente. Solo tiene que mirar.
+
+{{< image-text image="/images/212-vision_infantil_analizada_con_plusoptix.webp" imageAlt="Leonor, óptico-optometrista, mide la vista con el equipo Plusoptix a una niña sonriente, acompañada por otra profesional de Ópticas Fausto" >}}
+Para ellos es una cámara de fotos con luces y sonidos. Para nosotros, los datos de sus dos ojos. Y para ti, un rato sin lágrimas.
+{{< /image-text >}}
+
+### Por qué le conviene a tu hijo
+
+- **Sin contacto y sin miedo** — el aparato parece una cámara de fotos, con luces y sonidos que llaman su atención. Tomamos la medida a un metro de distancia: puede estar sentado en tu regazo, sin apoyar la barbilla en aparatos grandes.
+- **En menos de un segundo** — la paciencia de los pequeños dura poco, y lo sabemos. Plusoptix mide los dos ojos a la vez, en cuanto el niño mira hacia las luces.
+- **Sin gotas** — otras pruebas dilatan la pupila y dejan la visión borrosa durante horas. Esta funciona con luz infrarroja inofensiva y una iluminación tenue.
+- **Detecta a tiempo lo que no se ve** — ayuda a identificar factores de riesgo de **ojo vago (ambliopía), estrabismo, astigmatismo o diferencias de graduación entre un ojo y otro**, antes de que el niño sepa hablar o quejarse de que ve mal.
+
+### Y si detecta algo, ¿qué pasa?
+
+Plusoptix es una excelente herramienta de cribado, pero **no sustituye a una revisión oftalmológica completa**, ni su resultado es una receta definitiva. Sirve para hacer una primera valoración rápida y saber si hay alguna anomalía. Si marca una alerta, te lo explicamos con calma y hacemos pruebas adicionales, o te recomendamos acudir al oftalmólogo pediátrico.
 
 {{< cta title="Pide su revisión antes del curso" microcopy="Revisión adaptada a la edad del niño · Resultado explicado con calma a los padres" >}}
 

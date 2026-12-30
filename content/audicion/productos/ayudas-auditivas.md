@@ -40,6 +40,10 @@ sections:
         answer: "Claro — es de hecho el caso más frecuente. Cuéntanos la situación (qué no oye, cómo es su casa, si usa audífono) y te recomendamos la ayuda concreta. Puede venir a probarla después con calma."
       - question: "¿Tenéis pilas de mi audífono?"
         answer: "Trabajamos pilas de Zinc-Aire de todos los tamaños estándar, compatibles con la mayoría de los audífonos del mercado. Trae la referencia o el propio audífono y salimos de dudas al momento — y si el aparato necesita algo más que pilas, nuestro [Servicio Técnico Multimarca](/audicion/servicios/mantenimiento-audifonos/) lo atiende sea cual sea su marca."
+      - question: "¿Los accesorios inalámbricos funcionan con cualquier audífono?"
+        answer: "[Los de esta página](#accesorios-inalambricos) son de Interton y están pensados para audífonos Interton. Si llevas otra marca, tráenos el tuyo y vemos qué opciones tiene."
+      - question: "¿Puedo manejar el audífono desde el móvil?"
+        answer: "Con audífonos Interton, sí: se controlan desde la app Interton Sound, que funciona con modelos de Apple y algunos Android. Ven con tu teléfono y comprobamos tu modelo en tienda. Y si lo tuyo no son las apps, el [Mini mando](#accesorios-inalambricos) es una alternativa bien sencilla."
 
   - type: cta
     preset: contact
@@ -65,6 +69,8 @@ El clásico conflicto doméstico — «¡baja eso!» / «¡es que no lo oigo!» 
 Sin cables por el salón, sin pelearos por el volumen — cada uno oye la tele a su gusto.
 {{< /image-text >}}
 
+¿Ya llevas un audífono Interton? Entonces puedes recibir el sonido de la tele directamente en él: mira los [accesorios inalámbricos](#accesorios-inalambricos).
+
 ## Transmisores y receptor de bolsillo
 
 - **Transmisores de timbre, teléfono y conversación** — para no perderte ninguna llamada ni visita.
@@ -72,6 +78,46 @@ Sin cables por el salón, sin pelearos por el volumen — cada uno oye la tele a
 
 {{< image-text image="/images/322-ayudas_auditivas_transmisor_telefono.webp" imageAlt="Transmisor inalámbrico de timbre y teléfono" >}}
 Se conecta al timbre, al teléfono o a quien te llama desde otra habitación — y avisa aunque no tengas puesto el audífono.
+{{< /image-text >}}
+
+## Accesorios inalámbricos: el sonido, directo a tu audífono {#accesorios-inalambricos}
+
+Si llevas un audífono Interton, puedes sacarle mucho más partido: estos accesorios le transmiten el sonido **de forma inalámbrica**, directamente de la televisión o de un altavoz a tus oídos. Y muchas cosas más: la voz de quien tienes delante, una llamada, tu música…
+
+### TV streamer: la tele, directa a tus audífonos
+
+Sonido claro y directo de la **televisión, los altavoces o el ordenador**, sin dispositivos intermedios. Es el modelo TV streamer 2.
+
+{{< image-text image="/images/322-ayudas_auditivas_tv_streamer2.webp" imageAlt="TV streamer de Interton junto al televisor del salón" reverse="true" >}}
+Tu fútbol, directo a tu audífono, y el volumen de la tele al gusto de los demás. Pequeños placeres de la vida.
+{{< /image-text >}}
+
+### Micro mic: la voz que quieres oír, más cerca
+
+Se lo das a la persona con la que conversas y la escuchas perfectamente, sobre todo en **ambientes ruidosos**. Transmite su voz directamente a tus audífonos **hasta a 25 metros**.
+
+### Multi mic: para no perderte nada en la mesa
+
+Hace todo lo que hace el Micro mic y, además, tiene **modo micrófono de mesa**, para escuchar a las personas que se sientan alrededor. Ideal para reuniones familiares o de negocios.
+
+{{< image-text image="/images/322-ayudas_auditivas_multi_mic.webp" imageAlt="Micrófono inalámbrico Multi mic en el centro de una mesa durante una comida familiar" >}}
+Ponlo junto al pan y disfruta de la sobremesa: también del chiste del cuñado.
+{{< /image-text >}}
+
+### Phone clip: llamadas y música por Bluetooth
+
+Transmite tus **conversaciones telefónicas y tu música** directamente a los audífonos por Bluetooth. Es el modelo Phone Clip 2. Y con la **app Interton Sound** controlas los audífonos desde el móvil: funciona con modelos de Apple y algunos Android.
+
+### Control remoto: todo a mano
+
+Controla fácilmente el **volumen y los programas** de tus audífonos, y también otros dispositivos de transmisión, como el de la TV, el Multi mic y el Micro mic. Es el modelo Remote Control 2.
+
+### Mini mando: pequeño, discreto y muy tuyo
+
+Ajustar el volumen y el programa, más fácil e intuitivo que nunca. Con sus **7,3 cm**, es una alternativa simple al botón del audífono o a la app Interton Sound, para un control discreto y personal. Compatible con **toda la familia de audífonos Interton**.
+
+{{< image-text image="/images/322-ayudas_auditivas_mini_mando.webp" imageAlt="Mano sosteniendo el Mini mando de Interton, de 7,3 centímetros" reverse="true" >}}
+Cabe en la palma de la mano: un toque, y a seguir con lo tuyo.
 {{< /image-text >}}
 
 ## Consumibles y kits de mantenimiento
