@@ -63,6 +63,10 @@ No recomendamos un filtro porque esté de moda: valoramos tu **sensibilidad a la
 
 **Fotocromático.** ¿Prefieres una sola gafa para todo? Las lentes fotocromáticas se oscurecen al sol y se aclaran en interior. → [Más sobre tratamientos de lentes](/vision/productos/lentes-oftalmicas/)
 
+{{< image-text image="/images/227-filtros_polarizados.webp" imageAlt="Mujer y hombre con gafas de lentes polarizadas y filtros ML" reverse="true" >}}
+Deporte y disfrutando del sol a pleno, pero protegiendo la vista de verdad.
+{{< /image-text >}}
+
 ¿Usas progresivas? Puedes tener también tus **gafas de sol progresivas** — y leer con ellas en la playa sin cambiar de gafas. → [Gafas progresivas](/vision/productos/gafas-progresivas/)
 
 ## Pantallas: confort hoy, prevención mañana

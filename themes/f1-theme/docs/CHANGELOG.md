@@ -1,5 +1,16 @@
 # F1 Theme · Changelog
 
+## Sin versión — jerarquía de titulares en el texto largo
+
+- **H2** del body: filete dorado de `4rem` × 3px debajo (`::after`, `--color-accent`).
+- **H3**: de `1.35rem` a `clamp(1.4rem, 1.1vw + 1rem, 1.6rem)`. En escritorio medía 21,6px
+  frente a 20px del texto; ahora, 25,6px.
+- **H4**: de `1.15rem` (18,4px, **menor** que el texto) a `1.25rem`, en `--color-accent-text`.
+  Su talla pasa a `:where()`: antes `{.fs-*}` no tenía efecto en un `####`.
+- Más espacio encima que debajo en los tres. Filete, color y márgenes, solo en
+  `.container.prose` (body de la página); las tallas, en cualquier `.prose`. Las cabeceras
+  centradas de bloque no cambian. Detalle: DESIGN_TOKENS.md 2.4.
+
 ## Sin versión — eyebrow en el prose
 
 - `.prose>p.eyebrow` (párrafo con `{.eyebrow}` encima de un `##`): alineado con el H2 y pegado a

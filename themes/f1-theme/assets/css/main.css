@@ -98,9 +98,42 @@
   font-size: 1.35rem;
   line-height: 1.25
 }
-.prose>h4 {
-  font-size: 1.15rem;
+/* Jerarquia del texto largo: cada nivel, un solo recurso. H2 = filete dorado,
+   H3 = tamano, H4 = color. Tallas con :where() para que {.fs-*} pueda cambiarlas. */
+.prose>:where(h3) {
+  font-size: clamp(1.4rem, 1.1vw + 1rem, 1.6rem)
+}
+.prose>:where(h4) {
+  font-size: 1.25rem; /* >= cuerpo (18-20px): con 1.15rem era menor que el texto */
   line-height: 1.3
+}
+/* Solo en el body de la pagina (.container.prose), que va sobre fondo claro: los
+   bloques (.prose a secas) pueden llevar fondo de color y ahi el dorado se pierde.
+   Mas aire encima que debajo: el titular pertenece a lo que sigue. */
+.container.prose>h2 {
+  margin-block: 2.1em .75em
+}
+.container.prose>h2:first-child {
+  margin-top: .83em
+}
+.container.prose>h2::after {
+  content: '';
+  display: block;
+  width: 4rem; /* fijo, no %: en pantallas anchas pareceria un separador */
+  height: 3px;
+  margin-top: .4em;
+  background: var(--color-accent)
+}
+.container.prose>h3 {
+  margin-block: 1.9em .5em
+}
+.container.prose>h4 {
+  margin-block: 1.6em .35em;
+  color: var(--color-accent-text)
+}
+.container.prose>h2+h3,
+.container.prose>h3+h4 {
+  margin-top: .9em
 }
 .block .container>h2:is(:first-child, .block-eyebrow + h2) {
   max-width: 60ch;

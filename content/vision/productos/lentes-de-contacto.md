@@ -126,7 +126,7 @@ Elaboramos **lentes protésicas personalizadas para personas con leucoma**, adap
 
 {{< figure src="/images/223-lente_protesica_despues.webp" alt="Mirada del mismo paciente con la lente protésica puesta: los dos ojos tienen un aspecto similar" caption="**Después:** con su lente protésica personalizada." >}}
 
-Este pequeño cambio estético no mejora cómo ves, pero sí, y enormemente, **cómo te ven a ti**.
+> Este pequeño cambio estético no mejora cómo ves, pero sí, y enormemente, **cómo te ven a ti**.
 
 No hay dos miradas iguales, así que tampoco hay dos lentes iguales. Cuéntanos tu caso con toda tranquilidad: lo vemos contigo, sin prisa.
 

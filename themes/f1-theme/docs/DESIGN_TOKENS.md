@@ -424,6 +424,23 @@ Y cuando dos reglas empatan en especificidad, gana **la última del archivo** �
 por eso `.block-banner{padding}` tuvo que moverse *antes* de los modificadores
 `.block-pad-*`, o pisaba siempre al parámetro `pad`.
 
+### 2.4 Jerarquía de titulares en el texto largo
+
+Cada nivel se distingue por **un solo recurso**:
+
+| Nivel | Recurso | Talla (escritorio / móvil 375) |
+|---|---|---|
+| H2 | Filete `--color-accent` de `4rem` × 3px, debajo | 34,6px / 28px |
+| H3 | Tamaño | 25,6px / 22,4px |
+| H4 | Color `--color-accent-text` | 20px / 20px |
+
+- **Ningún titular mide menos que el cuerpo** (18-20px).
+- Más aire encima que debajo: el titular pertenece a lo que sigue.
+- Filete de ancho fijo, no en %: en pantallas anchas parecería un separador.
+- Nunca verde: `--color-link` significa acción.
+- Filete, color y márgenes solo en `.container.prose` (body de la página, fondo claro). En un
+  bloque con fondo de paleta el dorado no contrasta.
+
 ---
 
 ## 3. Espaciado y medidas
